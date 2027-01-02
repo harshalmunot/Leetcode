@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/harshalmunot/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/harshalmunot/Leetcode/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/harshalmunot/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0784-letter-case-permutation](https://github.com/harshalmunot/Leetcode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/harshalmunot/Leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/harshalmunot/Leetcode/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1408-string-matching-in-an-array](https://github.com/harshalmunot/Leetcode/tree/main/1408-string-matching-in-an-array/) | Easy |
@@ -207,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0268-missing-number](https://github.com/harshalmunot/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/harshalmunot/Leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0784-letter-case-permutation](https://github.com/harshalmunot/Leetcode/tree/main/0784-letter-case-permutation/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/harshalmunot/Leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
@@ -305,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/harshalmunot/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/harshalmunot/Leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/harshalmunot/Leetcode/tree/main/0046-permutations/) | Medium |
+| [0784-letter-case-permutation](https://github.com/harshalmunot/Leetcode/tree/main/0784-letter-case-permutation/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
